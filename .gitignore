@@ -1,0 +1,16 @@
+# 缓存模型
+*.h5
+*.pkl
+
+# 日志
+*.log
+
+# 生成的图表和文档
+*.png
+*.pptx
+*.docx
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
